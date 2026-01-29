@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 9fc46c96991229bd60f262563621a90b
+      size: 447
+    outs:
+    - path: download/NPAtlas_download.tsv
+      hash: md5
+      md5: 10fd08163f5cda420e104dc21246db4f
+      size: 33671731
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/NPAtlas_download.tsv
+      hash: md5
+      md5: 10fd08163f5cda420e104dc21246db4f
+      size: 33671731
+    - path: stages/02_build.py
+      hash: md5
+      md5: 5c8abd9c4f132e7d78aa707b5061e84c
+      size: 1068
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: e63c4422005ca101699e2c344dd2950c
+      size: 12607004

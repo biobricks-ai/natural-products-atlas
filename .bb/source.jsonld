@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "Natural Products Atlas Download",
+  "url": "https://www.npatlas.org/download",
+  "dateAccessed": "2024-05-22",
+  "dcterms:source": "Natural Products Atlas",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "van Santen, J.A., Poynton, E.F., Iskakova, D. et al. The Natural Products Atlas 2.0: a database of microbially derived natural products. Nucleic Acids Res 50, D1317–D1323 (2022). https://doi.org/10.1093/nar/gkab1053"
+}

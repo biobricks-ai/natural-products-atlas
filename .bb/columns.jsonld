@@ -1,0 +1,63 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "npaid",
+      "description": "Unique Natural Products Atlas Identifier",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "InChI string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchikey",
+      "@type": "cheminf:CHEMINF_000059",
+      "description": "InChIKey",
+      "dataType": "string"
+    },
+    {
+      "name": "name",
+      "description": "Compound name",
+      "dataType": "string"
+    },
+    {
+      "name": "compound_molecular_formula",
+      "description": "Molecular formula",
+      "dataType": "string"
+    },
+    {
+      "name": "compound_molecular_weight",
+      "description": "Molecular weight",
+      "dataType": "float",
+      "unitCode": "Da"
+    },
+    {
+      "name": "genus",
+      "description": "Genus of the producing organism",
+      "dataType": "string"
+    },
+    {
+      "name": "origin_species",
+      "description": "Species of the producing organism",
+      "dataType": "string"
+    },
+    {
+      "name": "origin_type",
+      "description": "Type of the producing organism (e.g., Bacterium, Fungus)",
+      "dataType": "string"
+    }
+  ]
+}
